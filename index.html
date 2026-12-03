@@ -1,8 +1,8 @@
 <!DOCTYPE HTML>
-<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en"> <![endif]-->
-<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en"> <![endif]-->
-<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en"> <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="pt-BR"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="pt-BR"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="pt-BR"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="pt-BR"> <!--<![endif]-->
 
 <head>
 <meta charset="UTF-8">
@@ -34,6 +34,7 @@
   <link media="all" rel="stylesheet" href="css/override_bootstrap.css" type="text/css" />
   <link media="all" rel="stylesheet" href="css/add2home.css" type="text/css" />
   <link media="all" rel="stylesheet" href="css/font-awesome.css" type="text/css" />
+  <link rel="stylesheet" href="css/closure-notice.css">
 
   <script type="text/javascript" src="js/add2home.js" charset="utf-8"></script>
   <script src="js/jquery-1.7.2.min.js" type="text/javascript"></script>
@@ -53,83 +54,6 @@
   })();
 
 </script>
-<style>
-  /* Professional Holiday Banner Styles */
-  .info-banner-container {
-    background-color: #8B0000; /* Dark Red background */
-    color: #ffffff;
-    padding: 30px 15px;
-    text-align: center;
-    border-bottom: 5px solid #D4AF37; /* Gold border */
-    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-  }
-
-  .info-banner-content {
-    max-width: 800px;
-    margin: 0 auto;
-  }
-
-  .info-hours {
-    font-size: 1.2em;
-    margin-bottom: 10px;
-  }
-
-  .payment-alert {
-    background-color: rgba(0,0,0,0.2);
-    display: inline-block;
-    padding: 5px 15px;
-    border-radius: 4px;
-    font-size: 0.9em;
-    margin-bottom: 20px;
-  }
-
-  /* The Holiday Notice Box */
-  .holiday-notice-box {
-    border: 2px solid #D4AF37; /* Gold border */
-    background-color: #a00000; /* Slightly lighter red */
-    padding: 20px;
-    border-radius: 8px;
-    margin: 20px auto;
-    max-width: 500px;
-  }
-
-  .holiday-notice-box h2 {
-    color: #D4AF37; /* Gold text */
-    text-transform: uppercase;
-    font-size: 24px;
-    margin-top: 0;
-    line-height: 1.2;
-    text-shadow: 1px 1px 2px black;
-  }
-
-  .holiday-dates {
-    font-size: 1.3em;
-    line-height: 1.5em;
-    font-weight: bold;
-    margin: 15px 0;
-  }
-
-  /* WhatsApp Button */
-  .btn-whatsapp {
-    background-color: #25D366;
-    color: white !important;
-    padding: 12px 25px;
-    border-radius: 50px;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 16px;
-    display: inline-block;
-    transition: background 0.3s;
-    border: 1px solid white;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-  }
-
-  .btn-whatsapp:hover {
-    background-color: #1ebc57;
-    text-decoration: none;
-  }
-</style>
 </head>
 <body>
   <header>
@@ -157,35 +81,46 @@
     </nav>
   </header>
 
-  <div class="info-banner-container">
-  <div class="info-banner-content">
+  <section class="closure-notice" aria-labelledby="closure-heading">
+    <div class="closure-main">
+      <div class="closure-copy">
+        <p class="closure-label">Aviso de fechamento temporário</p>
+        <h1 id="closure-heading">Funcionaremos até <time datetime="2026-12-23">23 de dezembro.</time></h1>
+        <p class="closure-message">Depois dessa data, faremos uma pausa temporária.<br class="closure-desktop-break"> Agradecemos o carinho e o apoio de todos!</p>
+        <p class="closure-reopening">Divulgaremos aqui no site as informações sobre a reabertura.</p>
 
-    <div class="info-hours">
-      <strong>Horários:</strong> Quartas, Quintas e Sextas<br>
-      das 18:00 às 22:00
-    </div>
-
-    <div class="payment-alert">
-      ⚠️ Aceitamos somente PIX e dinheiro
-    </div>
-
-<!--     <div class="holiday-notice-box">
-      <h2>### AVISO DE FÉRIAS ###</h2>
-      <div class="holiday-dates">
-        ENTRAREMOS EM BREVE RECESSO.<br>
-        ### ÚLTIMO DIA: <span style="color: #FFD700;">03/04/2026</span> ###<br>
-        (Sexta-feira)
+        <div class="closure-chinese" lang="zh-Hant">
+          <p class="closure-chinese-heading">本店營業至 <time datetime="2026-12-23">12月23日</time></p>
+          <p>之後將暫停營業。感謝大家一直支持！</p>
+          <p>（請繼續給「麵」子！）</p>
+          <p class="closure-reopening">我們會在本網站公布重新營業的消息。</p>
+        </div>
       </div>
-      <p style="font-weight: bold; font-size: 1.1em; line-height: 1.6; margin-top: 15px;">OBRIGADO PELO CARINHO DE TODOS ESSES ANOS!<br>
-      AGRADECEMOS A PREFERÊNCIA E ATÉ BREVE!</p>
-    </div> -->
 
-    <a href="https://wa.me/5511956724836" class="btn-whatsapp" target="_blank">
-      <i class="icon-comment"></i> Fale Conosco no WhatsApp
-    </a>
+      <div class="closure-art" aria-hidden="true">
+        <div class="closure-art-frame">
+          <div class="closure-art-seal"><span class="closure-art-bowl"></span></div>
+          <img class="closure-art-logo" src="img/loonhua_logo.png" alt="" width="176" height="49">
+          <span class="closure-art-name">Loon Hua</span>
+        </div>
+      </div>
+    </div>
 
-  </div>
-</div>
+    <div class="closure-details">
+      <div>
+        <p class="closure-detail-label">Horário habitual</p>
+        <p>Quarta a sexta, das 18h às 21h30</p>
+      </div>
+      <div>
+        <p class="closure-detail-label">Pagamento</p>
+        <p>Somente Pix e dinheiro</p>
+      </div>
+      <a class="closure-contact" href="https://wa.me/5511956724836" target="_blank" rel="noopener">
+        <i class="icon-comment" aria-hidden="true"></i>
+        <span>WhatsApp <span class="closure-phone">(11) 95672-4836</span></span>
+      </a>
+    </div>
+  </section>
 
 
     <div class="super-hero row">
@@ -208,7 +143,7 @@
 
                 <p>
                     <img src="img/mandu_01.jpg" class="polaroid">
-                    <h1>小籠包</h1>
+                    <h1 lang="zh-Hant">小籠包</h1>
                     <h5>Mandu - Steamed Pork Buns</h5>
                     <span class="paragraph_body">
                       Mandu é um bolinho de carne de porco com vegetal muito conhecido na China como "o pão do pequeno dragão." É cozido a vapor.
@@ -219,7 +154,7 @@
 
                 <p>
                     <img src="img/costelinha.jpg" class="polaroid">
-                    <h1>粉蒸排骨</h1>
+                    <h1 lang="zh-Hant">粉蒸排骨</h1>
                     <h5>Costelinha de Porco - Steamed Pork Rib</h5>
                     <span class="paragraph_body">
                       A nossa costelinha é a única do Brasil. Costela de porco a vapor com arroz japonês granulado ao redor e levemente apimentado. Acompanha batata doce.
@@ -230,7 +165,7 @@
 
                 <p>
                     <img src="img/wantan.jpg" class="polaroid">
-                    <h1>菜肉餛飩</h1>
+                    <h1 lang="zh-Hant">菜肉餛飩</h1>
                     <h5>Ensopado de Wan Tan - Won Ton Soup</h5>
                     <span class="paragraph_body">
                       Wan Tan (ravioli chinês) de carne de porco com caldo de frango e especiarias. Conhecido também como "Wan Tan de Shangai" pelo uso de carne de porco ao invés camarão - usado no sul da China.
@@ -241,7 +176,7 @@
 
                  <p>
                     <img src="img/noodle.jpg" class="polaroid">
-                    <h1>牛肉麵</h1>
+                    <h1 lang="zh-Hant">牛肉麵</h1>
                     <h5>Macarrão de Carne - Beef Noodles Soup</h5>
                     <span class="paragraph_body">
                       Macarrão feito pela própria casa com caldo de carne e especiarias. Acompanha vegetal e pedaços de carne bovina cozida em um molho especial. É muito popular na região do norte da China.
@@ -252,7 +187,7 @@
 
                  <p>
                     <img src="img/tendon.jpeg" class="polaroid">
-                    <h1>牛筋麵</h1>
+                    <h1 lang="zh-Hant">牛筋麵</h1>
                     <h5>Macarrão de Nervo Bovino - Beef Tendon Noodles Soup</h5>
                     <span class="paragraph_body">
                       Macarrão feito pela própria casa com caldo de tendao de carne e especiarias. Acompanha vegetal e pedaços de tendão bovina cozida em um molho especial. É muito popular na região do norte da China.
@@ -287,7 +222,7 @@
            <br><br>
            Horário de funcionamento:
            <br><br>
-           Quartas, Quintas, e Sextas, das 18h até 21:30h.
+           Quarta a sexta, das 18h às 21h30.
            <br>
           </p>
 
